@@ -1,4 +1,4 @@
-# iana
+# iana-publications
 
 Shared root namespace for the registries and databases the Internet Assigned Numbers Authority keeps.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/iana", branch: "main")`
-- `.product(name: "IANA", package: "iana")`
+- `.package(url: "https://github.com/rule-codes/iana-publications", branch: "main")`
+- `.product(name: "IANA", package: "iana-publications")`
 
 ## Products
 
@@ -22,9 +22,3 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - tvOS 27
 - watchOS 27
 - visionOS 27
-
-## Interface
-
-### IANA
-
-- `IANA` (enum)
