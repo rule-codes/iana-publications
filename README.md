@@ -1,5 +1,7 @@
 # iana-publications
 
+Not affiliated with, endorsed by or certified by IANA.
+
 Shared root namespace for the registries and databases the Internet Assigned Numbers Authority keeps.
 
 Class: standard.
